@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="soft_blue">#64B5F6</color>
-    <color name="soft_blue_dark">#42A5F5</color>
-    <color name="soft_blue_light">#BBDEFB</color>
-    <color name="white">#FFFFFF</color>
-    <color name="black">#000000</color>
+    <color name="brown_dark">#5D4037</color>
+    <color name="brown_soft">#8D6E63</color>
+    <color name="cream_gold">#D7BFA8</color>
+    <color name="cream_light">#F3E5D8</color>
+    <color name="cream_bg">#FFF8F0</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
 </resources>
